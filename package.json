@@ -1,0 +1,21 @@
+{
+  "name": "openai_test",
+  "version": "1.0.0",
+  "description": "Test OpenAI API with custom base URL and token",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": [
+    "openai",
+    "api",
+    "chat"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "openai": "^6.19.0"
+  }
+}
